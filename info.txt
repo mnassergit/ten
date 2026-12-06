@@ -1,0 +1,3 @@
+git commands to add account info:
+git config --global user.name "Mohamed Nasser"
+git config --global user.email "mohamed.nasser2511@gmail.com"
